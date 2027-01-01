@@ -404,7 +404,7 @@ Contributions, suggestions, and improvements are welcome.
 B.Tech – Artificial Intelligence and Data Science
 
 - GitHub: [vishwakaliyamoorthy](https://github.com/vishwakaliyamoorthy)
-- LinkedIn: [Vishwa Kaliyamoorthy](https://www.linkedin.com/in/vishwa-k-2a1a92327/)
+- LinkedIn: [Vishwa Kaliyamoorthy](https://www.linkedin.com/in/vishwakaliyamoorthy)
 
 ---
 
