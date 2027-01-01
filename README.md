@@ -4,7 +4,7 @@
 
 A machine learning-based student performance prediction system that explores academic, demographic, family, and lifestyle factors to estimate students' final Mathematics examination grades.
 
-Built using Python and Scikit-learn, with an interactive Streamlit application for real-time predictions.
+Built using Python and Scikit-learn, with an interactive Streamlit application for generating predictions.
 
 ---
 
@@ -14,15 +14,15 @@ Student Performance Intelligence is an end-to-end Data Science project focused o
 
 The project uses historical student data to explore relationships between academic and non-academic factors, develop predictive models, evaluate their performance, and expose the final model through a web-based application.
 
-The objective is not simply to train a machine learning model, but to implement the complete Data Science lifecycle, from data understanding and preprocessing to model development and deployment preparation.
+The objective is to implement the complete Data Science lifecycle, from data understanding and preprocessing to model development and application integration.
 
 ### Why this project?
 
 - **Data-driven understanding:** Explore how academic, family, demographic, and lifestyle attributes relate to student performance.
 - **Predictive modelling:** Develop regression models to estimate final examination grades.
 - **Model comparison:** Evaluate multiple algorithms using consistent performance metrics.
-- **Reusable preprocessing:** Maintain a separate, serialized preprocessing pipeline for inference.
-- **Interactive predictions:** Provide a web interface through which users can enter student information and receive predictions.
+- **Reusable preprocessing:** Maintain a serialized preprocessing pipeline for inference.
+- **Interactive predictions:** Provide a web interface for generating student performance predictions.
 
 > **Project Status:** Data exploration, preprocessing, model training, evaluation, serialization, prediction module, and Streamlit application are completed. Public deployment is the next milestone.
 
@@ -32,8 +32,6 @@ The objective is not simply to train a machine learning model, but to implement 
 
 ### 1. Data Understanding and Exploratory Data Analysis
 
-The first stage focuses on understanding the dataset and identifying meaningful patterns.
-
 - Dataset structure and statistical inspection.
 - Numerical and categorical feature analysis.
 - Distribution analysis.
@@ -42,8 +40,6 @@ The first stage focuses on understanding the dataset and identifying meaningful 
 - Exploration of academic and non-academic factors.
 
 ### 2. Data Preprocessing
-
-A structured preprocessing workflow prepares the raw dataset for machine learning.
 
 - Data quality and consistency checks.
 - Identification of nominal, ordinal, and numerical features.
@@ -56,11 +52,11 @@ A structured preprocessing workflow prepares the raw dataset for machine learnin
 
 Three regression algorithms were implemented and evaluated.
 
-| Algorithm               | Purpose                          |
-| ----------------------- | -------------------------------- |
-| Linear Regression       | Baseline regression model        |
+| Algorithm | Purpose |
+|---|---|
+| Linear Regression | Baseline regression model |
 | Decision Tree Regressor | Non-linear tree-based regression |
-| Random Forest Regressor | Ensemble-based regression        |
+| Random Forest Regressor | Ensemble-based regression |
 
 Evaluation techniques include:
 
@@ -76,15 +72,13 @@ Evaluation techniques include:
 
 The trained Random Forest model identifies the relative predictive importance of input features.
 
-The most prominent features in the model include:
-
-| Feature      | Importance |
-| ------------ | ---------: |
-| G2           |     78.74% |
-| Absences     |     11.42% |
-| Reason: Home |      1.93% |
-| Age          |      0.94% |
-| G1           |      0.55% |
+| Feature | Importance |
+|---|---:|
+| G2 | 78.74% |
+| Absences | 11.42% |
+| Reason: Home | 1.93% |
+| Age | 0.94% |
+| G1 | 0.55% |
 
 The second-period examination grade (G2) emerged as the dominant predictive feature.
 
@@ -110,16 +104,16 @@ The application processes the inputs through the saved preprocessing pipeline an
 The baseline Random Forest model achieved the following results on the held-out test dataset.
 
 | Evaluation Metric | Result |
-| ----------------- | -----: |
-| MAE               |   1.17 |
-| MSE               |   3.90 |
-| RMSE              |   1.97 |
-| R² Score          |   0.81 |
+|---|---:|
+| MAE | 1.17 |
+| MSE | 3.90 |
+| RMSE | 1.97 |
+| R² Score | 0.81 |
 
 ### Interpretation
 
 - **MAE:** The average absolute prediction error is approximately 1.17 grade points.
-- **RMSE:** The model's root mean squared prediction error is approximately 1.97 grade points.
+- **RMSE:** The root mean squared prediction error is approximately 1.97 grade points.
 - **R²:** The model explains approximately 81% of the variance in the held-out test target values.
 
 These results reflect the selected dataset and train-test split. They should not be treated as guaranteed performance on unseen student populations.
@@ -180,9 +174,8 @@ The application runs locally at:
 
 `http://localhost:8501`
 
-\<!-- Add an application screenshot here after uploading it to the repository. -->
-
-\<!-- Example: ![Application Preview]\(screenshots/application.png) -->
+<!-- Add an application screenshot here after uploading it to the repository. -->
+<!-- Example: ![Application Preview](screenshots/application.png) -->
 
 ---
 
@@ -190,18 +183,49 @@ The application runs locally at:
 
 The project uses the following technologies across data analysis, machine learning, application development, and version control.
 
-\<p align="left">   \<a href="[https://www.python.org/](https://www.python.org/)">\<img src="[https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Python-3776AB?style=for-the-badge\&logo=python\&logoColor=white)" alt="Python"/>\</a>   \<a href="[https://pandas.pydata.org/](https://pandas.pydata.org/)">\<img src="[https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white](https://img.shields.io/badge/Pandas-150458?style=for-the-badge\&logo=pandas\&logoColor=white)" alt="Pandas"/>\</a>   \<a href="[https://numpy.org/](https://numpy.org/)">\<img src="[https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white](https://img.shields.io/badge/NumPy-013243?style=for-the-badge\&logo=numpy\&logoColor=white)" alt="NumPy"/>\</a>   \<a href="[https://scikit-learn.org/](https://scikit-learn.org/)">\<img src="[https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white](https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge\&logo=scikitlearn\&logoColor=white)" alt="Scikit-learn"/>\</a>   \<a href="[https://streamlit.io/](https://streamlit.io/)">\<img src="[https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge\&logo=streamlit\&logoColor=white)" alt="Streamlit"/>\</a>   \<a href="[https://matplotlib.org/](https://matplotlib.org/)">\<img src="[https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=plotly&logoColor=white](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge\&logo=plotly\&logoColor=white)" alt="Matplotlib"/>\</a>   \<a href="[https://seaborn.pydata.org/](https://seaborn.pydata.org/)">\<img src="[https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge](https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge)" alt="Seaborn"/>\</a>   \<a href="[https://jupyter.org/](https://jupyter.org/)">\<img src="[https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge\&logo=jupyter\&logoColor=white)" alt="Jupyter"/>\</a>   \<a href="[https://git-scm.com/](https://git-scm.com/)">\<img src="[https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white](https://img.shields.io/badge/Git-F05032?style=for-the-badge\&logo=git\&logoColor=white)" alt="Git"/>\</a>   \<a href="[https://github.com/](https://github.com/)">\<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub"/>\</a> \</p>
+<p align="left">
+  <a href="https://www.python.org/">
+    <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
+  </a>
+  <a href="https://pandas.pydata.org/">
+    <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas"/>
+  </a>
+  <a href="https://numpy.org/">
+    <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy"/>
+  </a>
+  <a href="https://scikit-learn.org/">
+    <img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="Scikit-learn"/>
+  </a>
+  <a href="https://streamlit.io/">
+    <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Streamlit"/>
+  </a>
+  <a href="https://matplotlib.org/">
+    <img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge" alt="Matplotlib"/>
+  </a>
+  <a href="https://seaborn.pydata.org/">
+    <img src="https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge" alt="Seaborn"/>
+  </a>
+  <a href="https://jupyter.org/">
+    <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" alt="Jupyter"/>
+  </a>
+  <a href="https://git-scm.com/">
+    <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
+  </a>
+  <a href="https://github.com/">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+  </a>
+</p>
 
-| Layer                   | Technology          | Purpose                          |
-| ----------------------- | ------------------- | -------------------------------- |
-| Programming Language    | Python              | Core development                 |
-| Data Manipulation       | Pandas, NumPy       | Data cleaning and transformation |
-| Data Visualization      | Matplotlib, Seaborn | Exploratory analysis             |
-| Machine Learning        | Scikit-learn        | Model development and evaluation |
-| Model Serialization     | Joblib              | Saving and loading ML artifacts  |
-| Web Application         | Streamlit           | Interactive prediction interface |
-| Development Environment | Jupyter Notebook    | Experimentation and analysis     |
-| Version Control         | Git, GitHub         | Source control and collaboration |
+| Layer | Technology | Purpose |
+|---|---|---|
+| Programming Language | Python | Core development |
+| Data Manipulation | Pandas, NumPy | Data cleaning and transformation |
+| Data Visualization | Matplotlib, Seaborn | Exploratory analysis |
+| Machine Learning | Scikit-learn | Model development and evaluation |
+| Model Serialization | Joblib | Saving and loading ML artifacts |
+| Web Application | Streamlit | Interactive prediction interface |
+| Development Environment | Jupyter Notebook | Experimentation and analysis |
+| Version Control | Git, GitHub | Source control and collaboration |
 
 ---
 
@@ -244,15 +268,15 @@ student-performance/
 
 ### Directory Responsibilities
 
-| Directory         | Responsibility                                         |
-| ----------------- | ------------------------------------------------------ |
-| `app/`            | Streamlit application                                  |
-| `data/raw/`       | Original dataset                                       |
-| `data/processed/` | Processed training and testing datasets                |
-| `models/`         | Serialized ML artifacts                                |
-| `notebooks/`      | Data exploration, preprocessing, and model development |
-| `src/`            | Reusable prediction logic                              |
-| `reports/`        | Project documentation and findings                     |
+| Directory | Responsibility |
+|---|---|
+| `app/` | Streamlit application |
+| `data/raw/` | Original dataset |
+| `data/processed/` | Processed training and testing datasets |
+| `models/` | Serialized ML artifacts |
+| `notebooks/` | Data exploration, preprocessing, and model development |
+| `src/` | Reusable prediction logic |
+| `reports/` | Project documentation and findings |
 
 ---
 
@@ -269,9 +293,9 @@ student-performance/
 **1. Clone the repository**
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/student-performance.git
+git clone https://github.com/vishwakaliyamoorthy/Student-performance-Predictor.git
 
-cd student-performance
+cd Student-performance-Predictor
 ```
 
 **2. Create a virtual environment**
@@ -318,7 +342,7 @@ This project uses the Student Performance Dataset from the UCI Machine Learning 
 
 **Dataset:** Student Performance
 
-**Source:** [https://archive.ics.uci.edu/dataset/320/student+performance](https://archive.ics.uci.edu/dataset/320/student+performance)
+**Source:** [UCI Machine Learning Repository](https://archive.ics.uci.edu/dataset/320/student+performance)
 
 The Mathematics dataset (`student-mat.csv`) contains:
 
@@ -351,13 +375,13 @@ This project is intended for educational experimentation and Data Science develo
 
 ## Future Improvements
 
-- Public deployment of the Streamlit application.
-- Docker containerization for reproducible deployment.
-- Improved cross-validation with preprocessing encapsulated inside a complete Scikit-learn Pipeline.
-- Interactive data visualizations within the application.
-- Individual prediction explanations.
-- Further investigation of model generalization.
-- Expanded datasets and additional regression algorithms.
+- [ ] Public deployment of the Streamlit application.
+- [ ] Docker containerization for reproducible deployment.
+- [ ] Improved cross-validation with preprocessing encapsulated inside a complete Scikit-learn Pipeline.
+- [ ] Interactive data visualizations within the application.
+- [ ] Individual prediction explanations.
+- [ ] Further investigation of model generalization.
+- [ ] Expanded datasets and additional regression algorithms.
 
 ---
 
@@ -375,18 +399,17 @@ Contributions, suggestions, and improvements are welcome.
 
 ## Author
 
-**Vishwa Kaliyamoorthy**
+**[Vishwa Kaliyamoorthy](https://github.com/vishwakaliyamoorthy)**
 
 B.Tech – Artificial Intelligence and Data Science
 
-- GitHub: @[vishwakaliyamoorthy](https://github.vishwakaliyamoorthy)
-- LinkedIn: [https://www.linkedin.com/in/vishwa-k-2a1a92327/](https://www.linkedin.com/in/vishwa-k-2a1a92327/)
+- GitHub: [vishwakaliyamoorthy](https://github.com/vishwakaliyamoorthy)
+- LinkedIn: [Vishwa Kaliyamoorthy](https://www.linkedin.com/in/vishwa-k-2a1a92327/)
 
 ---
 
-\<p align="center">
-&#x20; Student Performance Intelligence
-&#x20; \<br/>
-&#x20; \<sub>Built through data exploration, statistical reasoning, and machine learning.\</sub>
-\</p>
-
+<p align="center">
+  <b>Student Performance Intelligence</b>
+  <br/>
+  <sub>Built through data exploration, statistical reasoning, and machine learning.</sub>
+</p>
